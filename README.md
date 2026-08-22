@@ -1,22 +1,27 @@
 # Dipankara Downloads
 
-Official downloads for Dipankara. The installed application name is always **Dipankara**.
+Dipankara 的正式安装包下载页。电脑、手机和手表安装后，应用名称统一显示为 **Dipankara**。
 
-## Downloads
+## 正式下载
 
-Use the latest release for:
+请打开唯一的正式发布页，选择与你的设备对应的文件：
 
-- Windows PC
-- Mac (unsigned package; macOS may require manual approval on first launch)
-- Android phone
-- Android watch
+https://github.com/BTPXU/dipankara-releases/releases/latest
 
-The iPhone/iOS package is not published yet because a signed IPA is not available.
+当前提供：
 
-## File verification
+- Windows 电脑安装程序
+- Mac 电脑安装包
+- Android 手机安装包
+- Android 手表安装包
 
-Download `SHA256SUMS.txt` and compare the SHA-256 value with the downloaded file before installing.
+发布页里的文件名包含设备和版本号，安装后应用仍显示为 Dipankara。
 
-## Source code
+## 安装提醒
 
-Source code is kept in private development repositories. This repository contains release files and user-facing release notes only.
+- Windows 安装时保持网络连接，安装程序会自动准备运行所需组件。
+- Mac 首次打开可能需要在系统安全设置中允许打开。
+- Android 手机和手表必须选择对应设备的安装包，不能混用。
+- iPhone 版本目前尚未发布。
+
+源码保存在私有开发仓库；本仓库只提供正式安装包和面向用户的安装说明。
