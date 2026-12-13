@@ -1,4 +1,4 @@
-[![燃灯，三台设备上的同一个助手。用手表说话，让电脑处理，到手机查收。](poster.webp)](https://github.com/BTPXU/dipankara-releases/releases/latest)
+[![燃灯，三台设备上的同一个助手。用手表说话，让电脑处理，到手机查收。](assets/poster.webp)](https://github.com/BTPXU/dipankara-releases/releases/latest)
 
 **[下载燃灯](#安装指南)** · [第一次使用](#第一次使用) · [系统全图](https://wairc.cc/docs/#flow-all) · [安装包](#安装指南) · [开源计划](#开源计划)
 
@@ -10,53 +10,53 @@
 
 ## 角色与语音
 
-[![角色与语音。按住说话，松开后查看语音转写和当前角色的回复。](voice.webp)](https://wairc.cc/docs/#roles)
+[![角色与语音。按住说话，松开后查看语音转写和当前角色的回复。](assets/voice/voice.webp)](https://wairc.cc/docs/#roles)
 
 <p align="center">
-  <a href="switch-role.webp"><img width="278" src="switch-role.webp" alt="切换角色。点头像，选择想对话的角色。"></a>
-  <a href="hold-talk.webp"><img width="278" src="hold-talk.webp" alt="按住说话。输入栏变成「正在听」。"></a>
-  <a href="reply.webp"><img width="278" src="reply.webp" alt="松开看回复。松开后查看转写和回复。"></a>
+  <a href="assets/voice/switch-role.webp"><img width="278" src="assets/voice/switch-role.webp" alt="切换角色。点头像，选择想对话的角色。"></a>
+  <a href="assets/voice/hold-talk.webp"><img width="278" src="assets/voice/hold-talk.webp" alt="按住说话。输入栏变成「正在听」。"></a>
+  <a href="assets/voice/reply.webp"><img width="278" src="assets/voice/reply.webp" alt="松开看回复。松开后查看转写和回复。"></a>
 </p>
 
-[① 切换角色](switch-role.webp)　·　[② 按住说话](hold-talk.webp)　·　[③ 松开看回复](reply.webp)　·　[角色分工](https://wairc.cc/docs/#roles)
+[① 切换角色](assets/voice/switch-role.webp)　·　[② 按住说话](assets/voice/hold-talk.webp)　·　[③ 松开看回复](assets/voice/reply.webp)　·　[角色分工](https://wairc.cc/docs/#roles)
 
 ## 边缘与公会
 
-[![边缘与公会。建模任务交给边缘系统，成果发到手机。多人协作时，在公会任务卡里查看进度。](tasks.webp)](https://wairc.cc/docs/#guild-workflow)
+[![边缘与公会。建模任务交给边缘系统，成果发到手机。多人协作时，在公会任务卡里查看进度。](assets/guild/tasks.webp)](https://wairc.cc/docs/#guild-workflow)
 
 <p align="center">
-  <a href="receipt.webp"><img width="278" src="receipt.webp" alt="边缘交付作品。任务卡里收到小行星居所的模型文件。"></a>
-  <a href="model.webp"><img width="278" src="model.webp" alt="打开三维模型。转动作品，切到网格查看内部结构。"></a>
-  <a href="guild.webp"><img width="278" src="guild.webp" alt="公会成员回报。打开另一张任务卡，查看成员依次回复。"></a>
+  <a href="assets/guild/receipt.webp"><img width="278" src="assets/guild/receipt.webp" alt="边缘交付作品。任务卡里收到小行星居所的模型文件。"></a>
+  <a href="assets/guild/model.webp"><img width="278" src="assets/guild/model.webp" alt="打开三维模型。转动作品，切到网格查看内部结构。"></a>
+  <a href="assets/guild/guild.webp"><img width="278" src="assets/guild/guild.webp" alt="公会成员回报。打开另一张任务卡，查看成员依次回复。"></a>
 </p>
 
-[① 边缘交付作品](receipt.webp)　·　[② 打开三维模型](model.webp)　·　[③ 公会成员回报](guild.webp)　·　[公会协作](https://wairc.cc/docs/#guild-workflow)
+[① 边缘交付作品](assets/guild/receipt.webp)　·　[② 打开三维模型](assets/guild/model.webp)　·　[③ 公会成员回报](assets/guild/guild.webp)　·　[公会协作](https://wairc.cc/docs/#guild-workflow)
 
 ## 梦宙
 
-[![梦宙。在手机上看角色走进夜色，在电脑上跟着小鱼出海，看鲸跃出水面。](dream.webp)](https://wairc.cc/docs/#dream-universe-workflow)
+[![梦宙。在手机上看角色走进夜色，在电脑上跟着小鱼出海，看鲸跃出水面。](assets/dream/dream.webp)](https://wairc.cc/docs/#dream-universe-workflow)
 
 <p align="center">
-  <a href="night.webp"><img width="278" src="night.webp" alt="手机入场。星光散开，人物和城市出现在夜色里。"></a>
-  <a href="boat.webp"><img width="278" src="boat.webp" alt="登上船头。跟着小鱼看夕阳落在水面上。"></a>
-  <a href="whale.webp"><img width="278" src="whale.webp" alt="海上鲸跃。抬头就能看见鲸从船前跃起。"></a>
+  <a href="assets/dream/night.webp"><img width="278" src="assets/dream/night.webp" alt="手机入场。星光散开，人物和城市出现在夜色里。"></a>
+  <a href="assets/dream/boat.webp"><img width="278" src="assets/dream/boat.webp" alt="登上船头。跟着小鱼看夕阳落在水面上。"></a>
+  <a href="assets/dream/whale.webp"><img width="278" src="assets/dream/whale.webp" alt="海上鲸跃。抬头就能看见鲸从船前跃起。"></a>
 </p>
 
-[① 手机入场](night.webp)　·　[② 登上船头](boat.webp)　·　[③ 海上鲸跃](whale.webp)　·　[梦宙与设备](https://wairc.cc/docs/#dream-universe-workflow)
+[① 手机入场](assets/dream/night.webp)　·　[② 登上船头](assets/dream/boat.webp)　·　[③ 海上鲸跃](assets/dream/whale.webp)　·　[梦宙与设备](https://wairc.cc/docs/#dream-universe-workflow)
 
 ## 环境感知
 
 <p align="center">
-  <a href="watch.gif"><img width="278" src="watch.gif" alt="手表开启环境感知"></a>
-  <a href="desktop.gif"><img width="278" src="desktop.gif" alt="电脑结合手表数据和环境声分析变化"></a>
-  <a href="phone.gif"><img width="278" src="phone.gif" alt="手机收到降温提醒"></a>
+  <a href="assets/devices/watch.gif"><img width="278" src="assets/devices/watch.gif" alt="手表开启环境感知"></a>
+  <a href="assets/devices/desktop.gif"><img width="278" src="assets/devices/desktop.gif" alt="电脑结合手表数据和环境声分析变化"></a>
+  <a href="assets/devices/phone.gif"><img width="278" src="assets/devices/phone.gif" alt="手机收到降温提醒"></a>
 </p>
 
-[① 手表开启感知](watch.gif)　→　[② 电脑分析变化](desktop.gif)　→　[③ 手机收到提醒](phone.gif)
+[① 手表开启感知](assets/devices/watch.gif)　→　[② 电脑分析变化](assets/devices/desktop.gif)　→　[③ 手机收到提醒](assets/devices/phone.gif)
 
 ## 系统全图
 
-[![燃灯官网系统全图，展示设备接入、语音处理、会话与模型、角色与工具、回复与成果。点图进入可缩放的官网原图。](architecture.svg)](https://wairc.cc/docs/#flow-all)
+[![燃灯官网系统全图，展示设备接入、语音处理、会话与模型、角色与工具、回复与成果。点图进入可缩放的官网原图。](assets/architecture.svg)](https://wairc.cc/docs/#flow-all)
 
 [打开交互全图](https://wairc.cc/docs/#flow-all) · [设备连接](https://wairc.cc/docs/#flow-devices) · [普通对话](https://wairc.cc/docs/#flow-chat) · [感知与资料](https://wairc.cc/docs/#flow-context) · [公会](https://wairc.cc/docs/#guild-workflow) · [媒体与新闻](https://wairc.cc/docs/#flow-media) · [梦宙](https://wairc.cc/docs/#dream-universe-workflow)
 
