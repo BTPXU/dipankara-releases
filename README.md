@@ -4,9 +4,9 @@
 
 ## 下载燃灯
 
-**[微软电脑](https://github.com/BTPXU/dipankara-releases/releases/download/v2.0.0/Dipankara-Windows-v2.0.0-Setup.exe)**　·　**[苹果电脑](https://github.com/BTPXU/dipankara-releases/releases/download/v2.0.0/Dipankara-Mac-v2.0.0.dmg)**　·　**[安卓手机](https://github.com/BTPXU/dipankara-releases/releases/download/v2.0.0/Dipankara-Android-v2.0.0.apk)**　·　**[安卓手表](https://github.com/BTPXU/dipankara-releases/releases/download/v2.0.0/Dipankara-Watch-v2.0.0.apk)**
+**[微软电脑](https://github.com/BTPXU/dipankara-releases/releases/download/v2.0.0/Dipankara-Windows-v2.0.0-Setup.exe)** · **[苹果电脑](https://github.com/BTPXU/dipankara-releases/releases/download/v2.0.0/Dipankara-Mac-v2.0.0.dmg)** · **[安卓手机](https://github.com/BTPXU/dipankara-releases/releases/download/v2.0.0/Dipankara-Android-v2.0.0.apk)** · **[安卓手表](https://github.com/BTPXU/dipankara-releases/releases/download/v2.0.0/Dipankara-Watch-v2.0.0.apk)**
 
-[v2.0.0 版本说明](https://github.com/BTPXU/dipankara-releases/releases/tag/v2.0.0)　·　[苹果电脑备用包](https://github.com/BTPXU/dipankara-releases/releases/download/v2.0.0/Dipankara-Mac-v2.0.0.app.zip)
+[v2.0.0 版本说明](https://github.com/BTPXU/dipankara-releases/releases/tag/v2.0.0) · [苹果电脑备用包](https://github.com/BTPXU/dipankara-releases/releases/download/v2.0.0/Dipankara-Mac-v2.0.0.app.zip)
 
 苹果电脑的兼容性仍待验证，苹果手机版暂未发布。
 
@@ -16,17 +16,17 @@
 2. **还没接入模型？** 打开「设置 → 模型设置」，为当前角色填好服务商提供的连接信息，再发一条消息。[查看配置顺序](https://wairc.cc/docs/#settings-order)
 3. **按需连接手机或手表。** 打开电脑上的「设备连接」，让每台设备分别与电脑配对。[查看配对步骤](https://wairc.cc/docs/#device-pairing)
 
-[完整指南](https://wairc.cc/docs/#start)　·　[角色分工](#角色分工)　·　[操作演示](#操作演示)　·　[系统全图](#系统全图)　·　[开源计划](#开源计划)
+[完整指南](https://wairc.cc/docs/#start) · [角色分工](#角色分工) · [操作演示](#操作演示) · [系统全图](#系统全图) · [开源计划](#开源计划)
 
 ## 角色分工
 
 在「设置 → 角色设置」里，可以分别修改两位对话角色的名字、称呼和头像。**日常角色和公会会长都能聊天**，要请多人协作时，把任务交给会长。
 
-| 你要做什么 | 谁来处理 |
+| 想做什么 | 谁来处理 |
 | --- | --- |
 | 日常对话 | [日常角色](https://wairc.cc/docs/#role-companion)结合当前对话和允许使用的资料回答，需要时调用工具。 |
 | 发起委托 | [公会会长](https://wairc.cc/docs/#role-chair)接收目标和附件，记下你指定的成员，再交给总管。 |
-| 跟进、验收 | [冒险者公会总管](https://wairc.cc/docs/#role-supervisor)安排成员、汇总进展并核对成果。 |
+| 跟进验收 | [冒险者公会总管](https://wairc.cc/docs/#role-supervisor)安排成员、汇总进展并核对成果。 |
 | 执行任务 | [冒险者](https://wairc.cc/docs/#role-adventurer)按分工执行，在原任务里提交进度、结果和依据。 |
 | 接收成果 | [信使](https://wairc.cc/docs/#role-messenger)投递已核对的文字、语音或文件，并回报接收状态。 |
 | 制作作品 | [梦之队成员](https://wairc.cc/docs/#role-team)可以接话，也可把制作需求交给边缘系统，调用制作工具。 |
@@ -50,7 +50,7 @@
   <a href="assets/devices/phone.gif"><img width="32%" src="assets/devices/phone.gif" alt="手机收到添衣提醒"></a>
 </p>
 
-[手表采集设置](https://wairc.cc/docs/#watch-sensors)　·　[感知、记忆与知识库](https://wairc.cc/docs/#desktop-context-details)　·　[消息与投递](https://wairc.cc/docs/#device-messages)
+[手表采集设置](https://wairc.cc/docs/#watch-sensors) · [感知、记忆与知识库](https://wairc.cc/docs/#desktop-context-details) · [消息与投递](https://wairc.cc/docs/#device-messages)
 
 <details>
 <summary><strong>角色与语音</strong>　切换角色、按住说话、查看回复</summary>
@@ -63,7 +63,7 @@
   <a href="assets/voice/reply.webp"><img width="32%" src="assets/voice/reply.webp" alt="松开查看语音转写和当前角色的回复"></a>
 </p>
 
-[切换与通话](https://wairc.cc/docs/#conversation)　·　[声音设置](https://wairc.cc/docs/#device-audio)
+[切换与通话](https://wairc.cc/docs/#conversation) · [声音设置](https://wairc.cc/docs/#device-audio)
 
 </details>
 
@@ -78,7 +78,7 @@
   <a href="assets/guild/guild.webp"><img width="32%" src="assets/guild/guild.webp" alt="查看公会成员各自的回报"></a>
 </p>
 
-[边缘系统与作品](https://wairc.cc/docs/#edge-workflow)　·　[公会委托与验收](https://wairc.cc/docs/#guild-workflow)
+[边缘系统与作品](https://wairc.cc/docs/#edge-workflow) · [公会委托与验收](https://wairc.cc/docs/#guild-workflow)
 
 </details>
 
@@ -93,7 +93,7 @@
   <a href="assets/dream/whale.webp"><img width="32%" src="assets/dream/whale.webp" alt="鲸跃出水面"></a>
 </p>
 
-[梦宙与设备](https://wairc.cc/docs/#dream-universe-workflow)　·　[手机场景设置](https://wairc.cc/docs/#phone-dream-settings)
+[梦宙与设备](https://wairc.cc/docs/#dream-universe-workflow) · [手机场景设置](https://wairc.cc/docs/#phone-dream-settings)
 
 </details>
 
@@ -101,7 +101,7 @@
 
 [![三端设备、对话角色、任务分派与成果交付的关系图。点图打开交互版。](assets/architecture.svg)](https://wairc.cc/docs/#flow-all)
 
-[打开可缩放全图](https://wairc.cc/docs/#flow-all)　·　[设备连接](https://wairc.cc/docs/#flow-devices)　·　[角色交接](https://wairc.cc/docs/#flow-roles)　·　[媒体与新闻](https://wairc.cc/docs/#flow-media)　·　[工具与技能](https://wairc.cc/docs/#flow-skills)
+[打开可缩放全图](https://wairc.cc/docs/#flow-all) · [设备连接](https://wairc.cc/docs/#flow-devices) · [角色交接](https://wairc.cc/docs/#flow-roles) · [媒体与新闻](https://wairc.cc/docs/#flow-media) · [工具与技能](https://wairc.cc/docs/#flow-skills)
 
 ## 开源计划
 
