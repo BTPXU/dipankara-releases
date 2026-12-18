@@ -1,56 +1,26 @@
-![燃灯 · 一个助手，三台设备。电脑、手机和手表上的应用界面。](assets/poster.webp)
+# 燃灯 Dipankara
 
-**燃灯（Dipankara）** 是一款智能助手。只用电脑就能聊天、查资料、交办任务。配对后，你还可以对手表说出需求，让电脑处理，再用手机接收文件。
+**用声音完成所有的事务。** 在电脑上和角色对话、查资料、交办任务。配对后，可以从手表说出需求，在手机上看同一件事的进展和结果。
 
-## 下载燃灯
+**[按设备下载](https://wairc.cc/app/#downloads)** · [第一次使用](#第一次使用) · [操作演示](#三端接力) · [系统全图](https://wairc.cc/docs/#flow-all)
 
-**[微软电脑](https://github.com/BTPXU/dipankara-releases/releases/download/v2.0.0/Dipankara-Windows-v2.0.0-Setup.exe)** · **[苹果电脑](https://github.com/BTPXU/dipankara-releases/releases/download/v2.0.0/Dipankara-Mac-v2.0.0.dmg)** · **[安卓手机](https://github.com/BTPXU/dipankara-releases/releases/download/v2.0.0/Dipankara-Android-v2.0.0.apk)** · **[安卓手表](https://github.com/BTPXU/dipankara-releases/releases/download/v2.0.0/Dipankara-Watch-v2.0.0.apk)**
+## 三端接力
 
-[v2.0.0 版本说明](https://github.com/BTPXU/dipankara-releases/releases/tag/v2.0.0) · [苹果电脑备用包](https://github.com/BTPXU/dipankara-releases/releases/download/v2.0.0/Dipankara-Mac-v2.0.0.app.zip)
+手表开启环境感知，电脑结合设备数据和环境声音判断变化，手机收到降温提醒。点任意一段动图可放大。
 
-苹果电脑的兼容性仍待验证，苹果手机版暂未发布。
+| ① 手表开启感知 | ② 电脑判断变化 | ③ 手机收到提醒 |
+| :---: | :---: | :---: |
+| [![点手表上的环境感知按钮](assets/devices/watch.gif)](assets/devices/watch.gif) | [![电脑查看传感器数据并生成提醒](assets/devices/desktop.gif)](assets/devices/desktop.gif) | [![手机弹出降温信息卡](assets/devices/phone.gif)](assets/devices/phone.gif) |
 
-### 第一次使用
+[手表感知设置](https://wairc.cc/docs/#watch-sensors) · [电脑感知与记忆](https://wairc.cc/docs/#desktop-context-details) · [手机消息接收](https://wairc.cc/docs/#device-messages)
 
-1. **在电脑上试聊。** 安装后打开「对话」，点头像选角色，发一条文字消息。
-2. **还没接入模型？** 打开「设置 → 模型设置」，为当前角色填好服务商提供的连接信息，再发一条消息。[查看配置顺序](https://wairc.cc/docs/#settings-order)
-3. **按需连接手机或手表。** 打开电脑上的「设备连接」，让每台设备分别与电脑配对。[查看配对步骤](https://wairc.cc/docs/#device-pairing)
+## 第一次使用
 
-[完整指南](https://wairc.cc/docs/#start) · [角色分工](#角色分工) · [操作演示](#操作演示) · [系统全图](#系统全图) · [开源计划](#开源计划)
+1. 在[官网下载区](https://wairc.cc/app/#downloads)安装电脑版。
+2. 打开「设置 → 模型设置」，填好服务商提供的地址、密钥和模型名称，再到「对话」发第一条消息。[看模型设置](https://wairc.cc/docs/#settings-order)
+3. 需要手机或手表时，在电脑打开「设备连接」，按设备逐一配对。出门后也要连接电脑，再[申请全球漫游](https://wairc.cc/gateway/)并按指南设置跨网密钥。[看设备配对](https://wairc.cc/docs/#device-pairing)
 
-## 角色分工
-
-在「设置 → 角色设置」里，可以分别修改两位对话角色的名字、称呼和头像。**日常角色和公会会长都能聊天**，要请多人协作时，把任务交给会长。
-
-| 想做什么 | 谁来处理 |
-| --- | --- |
-| 日常对话 | [日常角色](https://wairc.cc/docs/#role-companion)结合当前对话和允许使用的资料回答，需要时调用工具。 |
-| 发起委托 | [公会会长](https://wairc.cc/docs/#role-chair)接收目标和附件，记下你指定的成员，再交给总管。 |
-| 跟进验收 | [冒险者公会总管](https://wairc.cc/docs/#role-supervisor)安排成员、汇总进展并核对成果。 |
-| 执行任务 | [冒险者](https://wairc.cc/docs/#role-adventurer)按分工执行，在原任务里提交进度、结果和依据。 |
-| 接收成果 | [信使](https://wairc.cc/docs/#role-messenger)投递已核对的文字、语音或文件，并回报接收状态。 |
-| 制作作品 | [梦之队成员](https://wairc.cc/docs/#role-team)可以接话，也可把制作需求交给边缘系统，调用制作工具。 |
-| 人物通话 | [手机梦宙角色](https://wairc.cc/docs/#role-phone-participant)出场后，可以在接通的通话里和你对话。 |
-
-**试一次公会委托**
-
-把两份资料发给会长，请成员分别核对日期和金额，最后把差异表发到手机。打开原任务卡就能看每位成员的进度，补充要求也在这里回复。[查看完整办事流程](https://wairc.cc/docs/#guild-workflow)
-
-## 操作演示
-
-画面里的角色名和消息仅用于演示。点小图放大，展开分组查看操作细节。
-
-### 一条降温提醒怎样送到手机？
-
-手表开启环境感知，电脑根据收到的信息判断是否需要提醒，手机收到消息。
-
-<p align="center">
-  <a href="assets/devices/watch.gif"><img width="32%" src="assets/devices/watch.gif" alt="手表开启环境感知"></a>
-  <a href="assets/devices/desktop.gif"><img width="32%" src="assets/devices/desktop.gif" alt="电脑分析变化"></a>
-  <a href="assets/devices/phone.gif"><img width="32%" src="assets/devices/phone.gif" alt="手机收到添衣提醒"></a>
-</p>
-
-[手表采集设置](https://wairc.cc/docs/#watch-sensors) · [感知、记忆与知识库](https://wairc.cc/docs/#desktop-context-details) · [消息与投递](https://wairc.cc/docs/#device-messages)
+## 更多实机操作
 
 <details>
 <summary><strong>角色与语音</strong>　切换角色、按住说话、查看回复</summary>
@@ -82,20 +52,23 @@
 
 </details>
 
-<details>
-<summary><strong>梦宙</strong>　人物入场、登船出海、海上观鲸</summary>
+## 角色分工
 
-[![手机人物入场与电脑海上场景。](assets/dream/dream.webp)](https://wairc.cc/docs/#dream-universe-workflow)
+在「设置 → 角色设置」里，可以分别修改两位对话角色的名字、称呼和头像。**日常角色和公会会长都能聊天**，要请多人协作时，把任务交给会长。
 
-<p align="center">
-  <a href="assets/dream/night.webp"><img width="32%" src="assets/dream/night.webp" alt="手机上的夜景和人物入场"></a>
-  <a href="assets/dream/boat.webp"><img width="32%" src="assets/dream/boat.webp" alt="从船头看向海面"></a>
-  <a href="assets/dream/whale.webp"><img width="32%" src="assets/dream/whale.webp" alt="鲸跃出水面"></a>
-</p>
+| 想做什么 | 谁来处理 |
+| --- | --- |
+| 日常对话 | [日常角色](https://wairc.cc/docs/#role-companion)结合当前对话和允许使用的资料回答，需要时调用工具。 |
+| 发起委托 | [公会会长](https://wairc.cc/docs/#role-chair)接收目标和附件，记下你指定的成员，再交给总管。 |
+| 跟进验收 | [冒险者公会总管](https://wairc.cc/docs/#role-supervisor)安排成员、汇总进展并核对成果。 |
+| 执行任务 | [冒险者](https://wairc.cc/docs/#role-adventurer)按分工执行，在原任务里提交进度、结果和依据。 |
+| 接收成果 | [信使](https://wairc.cc/docs/#role-messenger)投递已核对的文字、语音或文件，并回报接收状态。 |
+| 制作作品 | [梦之队成员](https://wairc.cc/docs/#role-team)可以接话，也可把制作需求交给边缘系统，调用制作工具。 |
+| 人物通话 | [手机梦宙角色](https://wairc.cc/docs/#role-phone-participant)出场后，可以在接通的通话里和你对话。 |
 
-[梦宙与设备](https://wairc.cc/docs/#dream-universe-workflow) · [手机场景设置](https://wairc.cc/docs/#phone-dream-settings)
+**试一次公会委托**
 
-</details>
+把两份资料发给会长，请成员分别核对日期和金额，最后把差异表发到手机。打开原任务卡就能看每位成员的进度，补充要求也在这里回复。[查看完整办事流程](https://wairc.cc/docs/#guild-workflow)
 
 ## 系统全图
 
@@ -103,8 +76,12 @@
 
 [打开可缩放全图](https://wairc.cc/docs/#flow-all) · [设备连接](https://wairc.cc/docs/#flow-devices) · [角色交接](https://wairc.cc/docs/#flow-roles) · [媒体与新闻](https://wairc.cc/docs/#flow-media) · [工具与技能](https://wairc.cc/docs/#flow-skills)
 
+## 下载与版本
+
+[官网按设备下载](https://wairc.cc/app/#downloads)依次提供微软电脑、安卓手机、安卓手表、苹果电脑安装包。苹果电脑兼容性待验证，下载区也有备用压缩包。苹果手机版尚未发布。
+
+[最新版本说明和安装文件](https://github.com/BTPXU/dipankara-releases/releases/latest)
+
 ## 开源计划
 
-**整理完全部项目数据后，我们将公开燃灯的完整源码，包括网关系统。**
-
-目前这里提供安装包和演示。下载应用请使用上方的[设备安装包](#下载燃灯)。[了解网关如何连接设备](https://wairc.cc/docs/#device-gateway)
+整理完项目数据后，计划公开燃灯源码，包括网关系统。这里目前提供安装包、操作演示和版本说明。[了解设备连接](https://wairc.cc/docs/#device-gateway)
