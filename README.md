@@ -78,7 +78,7 @@
 
 ## 下载与版本
 
-[官网按设备下载](https://wairc.cc/app/#downloads)依次提供微软电脑、安卓手机、安卓手表、苹果电脑安装包。苹果电脑兼容性待验证，下载区也有备用压缩包。苹果手机版尚未发布。
+[官网按设备下载](https://wairc.cc/app/#downloads)提供微软电脑、安卓手机、安卓手表安装包。苹果电脑从「其他设备」下载，提供安装包和备用压缩包，版本待验证。苹果手机版暂未发布。
 
 [最新版本说明和安装文件](https://github.com/BTPXU/dipankara-releases/releases/latest)
 
