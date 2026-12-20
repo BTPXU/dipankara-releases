@@ -1,6 +1,6 @@
-# 燃灯 Dipankara
+# 燃灯 Dipankara · 用声音记录整个世纪，并完成一切。
 
-**用声音完成所有的事务。** 在电脑上和角色对话、查资料、交办任务。配对后，可以从手表说出需求，在手机上看同一件事的进展和结果。
+在电脑上和角色聊天、查资料。可以给梦之队和边缘系统交待任务，也可以委托冒险者公会分头办理。配对后，可以从手表说出需求，在手机上看同一件事的进展和结果。
 
 **[按设备下载](https://wairc.cc/app/#downloads)** · [第一次使用](#第一次使用) · [操作演示](#三端接力) · [系统全图](https://wairc.cc/docs/#flow-all)
 
@@ -63,7 +63,7 @@
 | 跟进验收 | [冒险者公会总管](https://wairc.cc/docs/#role-supervisor)安排成员、汇总进展并核对成果。 |
 | 执行任务 | [冒险者](https://wairc.cc/docs/#role-adventurer)按分工执行，在原任务里提交进度、结果和依据。 |
 | 接收成果 | [信使](https://wairc.cc/docs/#role-messenger)投递已核对的文字、语音或文件，并回报接收状态。 |
-| 制作作品 | [梦之队成员](https://wairc.cc/docs/#role-team)可以接话，也可把制作需求交给边缘系统，调用制作工具。 |
+| 交待任务 | [梦之队成员](https://wairc.cc/docs/#role-team)可以接话，也可把制作需求交给边缘系统，调用制作工具。 |
 | 人物通话 | [手机梦宙角色](https://wairc.cc/docs/#role-phone-participant)出场后，可以在接通的通话里和你对话。 |
 
 **试一次公会委托**
