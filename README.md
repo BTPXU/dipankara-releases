@@ -1,12 +1,18 @@
-# 燃灯 Dipankara · 用声音记录整个世纪，并完成一切。
+# Dipankara
 
-在电脑上和角色聊天、查资料。可以给梦之队和边缘系统交待任务，也可以委托冒险者公会分头办理。配对后，可以从手表说出需求，在手机上看同一件事的进展和结果。
+**[官方网站 · wairc.cc](https://wairc.cc/)**　·　[使用指南](https://wairc.cc/docs/)　·　[下载与版本](#下载与版本)　·　[全球漫游](https://wairc.cc/gateway/)
 
-**[按设备下载](https://wairc.cc/app/#downloads)** · [第一次使用](#第一次使用) · [操作演示](#三端接力) · [系统全图](https://wairc.cc/docs/#flow-all)
+**用声音记录整个世纪，并完成一切。**
+
+用手表说出需求，让电脑处理，到手机查收。你可以和角色聊天、查资料，也可以把任务交给梦之队和边缘系统，或委托冒险者公会分头办理。
+
+> **下载提示**　本仓库当前列出的 5 个安装包均为旧版。请先查看[官网的设备与版本说明](https://wairc.cc/app/#downloads)。
+
+[三端演示](#三端接力)　·　[第一次使用](#第一次使用)　·　[角色分工](#角色分工)　·　[系统全图](https://wairc.cc/docs/#flow-all)
 
 ## 三端接力
 
-手表开启环境感知，电脑结合设备数据和环境声音判断变化，手机收到降温提醒。点任意一段动图可放大。
+手表开启环境感知，电脑结合设备数据和环境声音判断变化，手机收到降温提醒。以下动图使用演示数据，点击可放大。
 
 | ① 手表开启感知 | ② 电脑判断变化 | ③ 手机收到提醒 |
 | :---: | :---: | :---: |
@@ -16,9 +22,9 @@
 
 ## 第一次使用
 
-1. 打开[官方网站 WAIRC.CC](https://wairc.cc/)，下载并安装电脑版。
+1. 先在[官网设备页](https://wairc.cc/app/#downloads)核对版本。已经安装电脑版的用户可以直接打开 Dipankara。
 2. 打开「设置 → 模型设置」，填好服务商提供的地址、密钥和模型名称，再到「对话」发第一条消息。[看模型设置](https://wairc.cc/docs/#settings-order)
-3. 需要手机或手表时，在电脑打开「设备连接」，按设备逐一配对。出门后也要连接电脑，再[申请全球漫游](https://wairc.cc/gateway/)并按指南设置跨网密钥。[看设备配对](https://wairc.cc/docs/#device-pairing)
+3. 需要手机或手表时，在电脑打开「设备连接」，按设备逐一配对。需要在外面连接家里的电脑时，可[申请全球漫游](https://wairc.cc/gateway/)并按指南设置跨网密钥。[看设备配对](https://wairc.cc/docs/#device-pairing)
 
 ## 更多实机操作
 
@@ -63,7 +69,7 @@
 | 跟进验收 | [冒险者公会总管](https://wairc.cc/docs/#role-supervisor)安排成员、汇总进展并核对成果。 |
 | 执行任务 | [冒险者](https://wairc.cc/docs/#role-adventurer)按分工执行，在原任务里提交进度、结果和依据。 |
 | 接收成果 | [信使](https://wairc.cc/docs/#role-messenger)投递已核对的文字、语音或文件，并回报接收状态。 |
-| 交待任务 | [梦之队成员](https://wairc.cc/docs/#role-team)可以接话，也可把制作需求交给边缘系统，调用制作工具。 |
+| 交办任务 | [梦之队成员](https://wairc.cc/docs/#role-team)可以接话，也可把制作需求交给边缘系统，调用制作工具。 |
 | 人物通话 | [手机梦宙角色](https://wairc.cc/docs/#role-phone-participant)出场后，可以在接通的通话里和你对话。 |
 
 **试一次公会委托**
@@ -78,12 +84,21 @@
 
 ## 下载与版本
 
-[按设备下载](https://wairc.cc/app/#downloads)微软电脑、安卓手机或安卓手表安装包。
+[官网设备页](https://wairc.cc/app/#downloads)　·　[历史版本](https://github.com/BTPXU/dipankara-releases/releases)
 
-~~苹果电脑~~（待验证） · ~~苹果手机~~（暂未发布）
+### v2.0.0 · 旧版归档
 
-[最新版本说明和安装文件](https://github.com/BTPXU/dipankara-releases/releases/latest)
+下列 5 个安装包仅供历史版本核对。官网设备页中标有同一版本号的链接也指向这些文件。
+
+| 设备 | 历史安装包 |
+| --- | --- |
+| 微软电脑 | ~~在线安装程序~~ |
+| 安卓手机 | ~~手机安装包~~ |
+| 安卓手表 | ~~手表安装包~~ |
+| 苹果电脑 | ~~安装包~~、~~备用压缩包~~ |
+
+~~苹果手机~~ 暂未发布。
 
 ## 开源计划
 
-整理完项目数据后，计划公开燃灯源码，包括网关系统。这里目前提供安装包、操作演示和版本说明。[了解设备连接](https://wairc.cc/docs/#device-gateway)
+项目资料整理完成后，计划公开 Dipankara 的源码，包括网关系统。这里提供操作演示和版本记录。[了解设备连接](https://wairc.cc/docs/#device-gateway)
