@@ -6,7 +6,7 @@
 
 用手表说出需求，让电脑处理，到手机查收。你可以和角色聊天、查资料，也可以把任务交给梦之队和边缘系统，或委托冒险者公会分头办理。
 
-> **下载提示**　当前只保留历史安装包。新包开放后，可在[官网设备页](https://wairc.cc/app/#downloads)按设备下载。
+> **燃灯 2.0 已发布**　[下载电脑版](https://github.com/BTPXU/dipankara-releases/releases/download/v2.0/Dipankara-2.0.0-Setup.exe)　·　[下载安卓手机版](https://github.com/BTPXU/dipankara-releases/releases/download/v2.0/android-phone-2.0.apk)　·　[下载安卓手表版](https://github.com/BTPXU/dipankara-releases/releases/download/v2.0/android-watch-2.0.apk)
 
 [三端演示](#三端接力)　·　[第一次使用](#第一次使用)　·　[角色分工](#角色分工)　·　[系统全图](https://wairc.cc/docs/#flow-all)
 
@@ -22,7 +22,7 @@
 
 ## 第一次使用
 
-1. 先在[官网设备页](https://wairc.cc/app/#downloads)核对版本。已经安装电脑版的用户可以直接打开 Dipankara。
+1. 先安装电脑版，再按需要安装手机或手表版。请阅读[系统要求和安装说明](https://github.com/BTPXU/dipankara-releases/releases/tag/v2.0)。只需下载对应设备的安装包。
 2. 打开「设置 → 模型设置」，填好服务商提供的地址、密钥和模型名称，再到「对话」发第一条消息。[看模型设置](https://wairc.cc/docs/#settings-order)
 3. 需要手机或手表时，在电脑打开「设备连接」，按设备逐一配对。需要在外面连接家里的电脑时，可[申请全球漫游](https://wairc.cc/gateway/)并按指南设置跨网密钥。[看设备配对](https://wairc.cc/docs/#device-pairing)
 
@@ -84,7 +84,7 @@
 
 ## 下载与版本
 
-[官网设备页](https://wairc.cc/app/#downloads)　·　[历史发布记录](https://github.com/BTPXU/dipankara-releases/releases)
+[官网设备页](https://wairc.cc/app/#downloads)　·　[2.0 发布说明](https://github.com/BTPXU/dipankara-releases/releases/tag/v2.0)　·　[历史发布记录](https://github.com/BTPXU/dipankara-releases/releases)
 
 ### 历史安装包
 
