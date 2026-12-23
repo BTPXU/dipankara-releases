@@ -16,7 +16,7 @@
 
 ## 第一次使用
 
-1. 在[官网下载区](https://wairc.cc/app/#downloads)安装电脑版。
+1. 打开[官方网站 WAIRC.CC](https://wairc.cc/)，下载并安装电脑版。
 2. 打开「设置 → 模型设置」，填好服务商提供的地址、密钥和模型名称，再到「对话」发第一条消息。[看模型设置](https://wairc.cc/docs/#settings-order)
 3. 需要手机或手表时，在电脑打开「设备连接」，按设备逐一配对。出门后也要连接电脑，再[申请全球漫游](https://wairc.cc/gateway/)并按指南设置跨网密钥。[看设备配对](https://wairc.cc/docs/#device-pairing)
 
@@ -78,7 +78,9 @@
 
 ## 下载与版本
 
-[官网按设备下载](https://wairc.cc/app/#downloads)提供微软电脑、安卓手机、安卓手表安装包。苹果电脑从「其他设备」下载，提供安装包和备用压缩包，版本待验证。苹果手机版暂未发布。
+[按设备下载](https://wairc.cc/app/#downloads)微软电脑、安卓手机或安卓手表安装包。
+
+~~苹果电脑~~（待验证） · ~~苹果手机~~（暂未发布）
 
 [最新版本说明和安装文件](https://github.com/BTPXU/dipankara-releases/releases/latest)
 
